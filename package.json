@@ -49,7 +49,8 @@
     "not ie 11"
   ],
   "resolutions": {
-    "minimatch": "11.0.3",
-    "glob": "14.0.3"
+    "minimatch": "11.0.10",
+    "glob": "14.0.7",
+    "tar": "8.1.3"
   }
 }
